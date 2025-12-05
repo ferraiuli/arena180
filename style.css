@@ -1,64 +1,141 @@
-*{
-padding: 0%;
-margin: 0%;
-box-sizing: border-box;
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
 
 }
 
-:root{
+:root {
     --roxo: #4700cf;
     --preto: #000;
     --laranja: #ffb340;
 }
-body{
+
+@font-face {
+    font-family:Sakana;
+    src: url(./fonts/Sakana.ttf);
+
+}
+
+
+body {
     background-color: #ffffff;
 
 }
 
 /* HEADER */
-header{
+header {
     width: 100%;
     background-color: #000;
 }
-header>div.container-flex{
-    display: flex  ;
+
+header>div.container-flex {
+    display: flex;
     align-items: center;
-justify-content:space-between;
-background-color:#000000;
-height: 248px;
+    justify-content: space-between;
+    background-color: #000000;
+    height: 248px;
 
 }
-.container-flex{
 
-width: 85%;
-max-width: 1440px;
-margin: 0 auto;
+.container-flex {
+
+    width: 85%;
+    max-width: 1440px;
+    margin: 0 auto;
 }
 
-#logo{
+#logo {
     width: 330px;
 }
-.links{
-/* background-color: blue; */
-display: flex;
-align-items: center;
-gap: 20px;
+
+.links {
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    gap: 20px;
 
 }
 
-.links a{
-font-size: 48px;
-color: var(--roxo);
-text-decoration: none;
+.links a {
+    font-size: 48px;
+    color: var(--roxo);
+    text-decoration: none;
+    font-family:"Sakana";
 }
 
-.links a:hover{
-color: var(--laranja);
-border-bottom: 3px solid var(--roxo);
+.links a:hover {
+    color: var(--laranja);
+    border-bottom: 3px solid var(--roxo);
+    font-family:"Sakana";
 }
 
 #icone-barras,
 #icone-x,
-#menu_botao{
+#menu_botao {
     display: none;
 }
+
+.linha-roxo {
+    height: 18px;
+    width: 100%;
+    background-color: var(--roxo);
+}
+
+/* SOBRE NOS */
+
+#sobre {
+
+    padding-top: 100px;
+    display: flex;
+    text-align: left;
+    font-size: 40px;
+
+
+}
+
+#sobre>div>h2 {
+    color: #4700cf;
+    text-align: center;
+    font-size: 75px;
+    text-decoration: underline 3px var(--roxo);
+    font-family:"Sakana";
+}
+
+#sobre>div>p {
+    padding-top: 50px;
+    max-width: 600px;
+    text-align: justify;
+
+}
+
+#sobre {
+    display: flex;
+    gap: 150px;
+}
+
+#planos{
+
+ color: #4700cf;
+    text-align: center;
+    font-size: 60px;
+    text-decoration: underline 3px var(--roxo);
+    font-family:"Sakana";
+padding-top: 120px;
+}
+
+
+.planos-container {
+  
+    display: flex; 
+    justify-content: center;
+    gap: 30px; 
+    margin: 20px auto; 
+}
+
+.plano img {
+    max-width: 100%; 
+    height: auto;
+    border-radius: 15px; 
+}
+
