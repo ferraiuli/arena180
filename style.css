@@ -220,8 +220,9 @@ width: 30%;
 }
 
 .banner>img{
-width: 2100px;
+width: 100%;
 max-width: 3000px;
+
 }
 footer {
     height: 250px;
@@ -255,7 +256,7 @@ footer .container-grid {
 }
 
 .icones-redes {
-    width: 240px;
+    width: 400px;
 
     display: flex;
     justify-content: space-between;
@@ -269,11 +270,13 @@ footer .container-grid {
     width: 80vw;
     max-width: 100%;
     margin: 0 auto;
+
 }
 .redes-sociais{
     display: flex;
     padding: 30px;
     margin: 30px;
+    
 }
 
 
