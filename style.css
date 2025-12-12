@@ -118,8 +118,8 @@ header>div.container-flex {
 
  color: #4700cf;
     text-align: center;
-    font-size: 60px;
-    text-decoration: underline 3px var(--roxo);
+    font-size: 80px;
+    text-decoration: underline 5px var(--roxo);
     font-family:"Sakana";
 padding-top: 120px;
 }
@@ -139,3 +139,193 @@ padding-top: 120px;
     border-radius: 15px; 
 }
 
+.botao-plano{
+border: none;
+background-color: var(--roxo);
+color: white;
+font-family: "Sakana";
+font-size: 48px;
+width: 60%;
+border-radius: 50px;
+
+}
+
+#equipe>div>h2{
+    color: #4700cf;
+        text-align: center;
+        font-size: 70px;
+        text-decoration: underline 5px var(--roxo);
+        font-family:"Sakana";
+    padding-top: 120px;
+
+}
+
+.treinadores{
+    display: flex;
+    padding: 5% 0;
+}
+
+
+.treinador{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+}
+.treinador>h2{
+    padding-top: 0% !important;
+    font-size: 45px;
+}
+
+.treinador>img{
+    width: 60%;
+}
+
+
+#produtos>div>h2{
+color: #4700cf;
+        text-align: center;
+        font-size: 70px;
+        text-decoration: underline 5px var(--roxo);
+        font-family:"Sakana";
+    padding-top: 120px;
+
+
+}
+
+#cases h2{
+    margin-right: 5px;
+
+}
+
+
+#cases{
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 50px;
+margin-bottom: 120px;
+
+}
+
+#cases img {
+
+border-radius: 40px;
+
+}
+#meuCarrossel {
+width: 30%;
+
+}
+
+.banner>img{
+width: 2100px;
+max-width: 3000px;
+}
+footer {
+    height: 250px;
+  background-color: #ffffff;
+}
+
+footer img {
+    height: 90px;
+}
+
+footer .container-grid {
+    height: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.redes-sociais {
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.redes-sociais p {
+    color: var(--branco);
+
+    font-family: "Recursive", sans-linear-bold;
+    font-size: 24px;
+}
+
+.icones-redes {
+    width: 240px;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.icones-redes a {
+    color: var(--branco);
+
+}
+.container-grid{
+    width: 80vw;
+    max-width: 100%;
+    margin: 0 auto;
+}
+.redes-sociais{
+    display: flex;
+    padding: 30px;
+    margin: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* -------------------- Responsividade --------------- */
+
+@media screen and (max-width: 768px) {
+#sombra {
+        background-color: #9D562390;
+        backdrop-filter: blur(10px);
+        z-index: 1;
+        position: fixed;
+        width: 100vw;
+        height: 100vh;
+        right: -101vw;
+        transition: .5s;
+    }
+
+    #menu_botao {
+        display: block;
+        z-index: 1;
+    }
+
+nav.menu {
+        /* height: 100vh; */
+        width: 200px;
+        padding: 0px 30px;
+
+        flex-direction: column;
+        justify-content: space-around;
+        gap: 15px;
+
+        position: fixed;
+        top: 165px;
+        right: -210px;
+        z-index: 1;
+        transition: .5s;
+    }
+
+}
